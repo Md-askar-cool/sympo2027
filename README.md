@@ -1,0 +1,68 @@
+# 🔥 PHOENIX '27 – Inter-College Technical Symposium
+
+**Department of Artificial Intelligence and Data Science**  
+**Sethu Institute of Technology** (An Autonomous Institution, NAAC 'A++' Accredited, Estd: 1995)  
+*Pulloor, Kariapatti – Taluk, Virudhunagar Dist – 626115, Tamil Nadu*
+
+📅 **Event Date:** February 05, 2027  
+🎟️ **Registration Fee:** ₹300 per participant (Includes Lunch, Welcome Kit & Certificate)  
+🔗 **Official Registration Link:** [Google Form Registration](https://docs.google.com/forms/d/e/1FAIpQLSd8z9_qtpH0shXrpxAfqFMg9-ZPQvwAmRl6vtFiF-tU2SIt1w/viewform?usp=publish-editor)
+
+---
+
+## 🌟 Chief Guest
+- **Mr. PRAVEEN KALLIMUTHU** — Founder @ *Tech Data Community*, Alumni – CSE (2021)
+
+---
+
+## 🎯 Events & Competitions
+
+### 📜 Flagship Event
+- **Paper Presentation:** Research presentations across Generative AI, Big Data Analytics, Computer Vision, Cybersecurity, IoT, and Smart Healthcare.
+
+### 💻 Technical Events
+1. **TECH TITANS** (*"Knowledge Meets Logic"*):
+   - Round 1: Tech Sprint (25 MCQs Screening)
+   - Round 2: Rapid Fire (60 Seconds)
+   - Round 3: Output Challenge (Code Prediction without compilers)
+2. **TECH CONNECT** (*"Think. Connect. Conquer."*):
+   - Round 1: Pixel Hunt (Blurred tech visuals)
+   - Round 2: Tech Puzzle Rush (OSI Model, ML pipeline, SDLC, Creator matchup)
+   - Round 3: One Minute Challenge (Buzzer tech quiz)
+3. **INNOVEX** (*"Where Ideas Turn Into Innovation"*):
+   - Phase 1: Idea Sprint (On-the-spot real-world problem statement)
+   - Phase 2: Innovation Pitch (Stage pitch before judges evaluated on 100-mark rubric)
+
+### 🎭 Non-Technical Events
+1. **BRAND BATTLE:** Logo trivia, slogan matchups, and 90-second impromptu ad pitch.
+2. **CINI CONNECT:** Frame identification, reverse dialogue / BGM hunt, and cinema connections.
+3. **VOICE VAULT:** Radio Jockey (RJ) hunt, voice modulation & dubbing, and spot debate.
+
+---
+
+## 👥 Organising Committee
+- **Chief Patron:** Mr. S. Mohamed Jaleel (Founder & Chairman)
+- **Patrons:**
+  - Mr. S. M. Seeni Mohaideen (Chief Executive Officer)
+  - Dr. S. M. Seeni Mohamed Aliar Maraikkayar (Joint Chief Executive Officer)
+  - Mrs. S. M. Nilofer Fathima (Director – R&D)
+  - Dr. S. M. Nazia Fathima (Director – Administration)
+- **Chief Coordinator:** Dr. G. D. Sivakumar (Principal)
+- **Coordinator:** Dr. S. Siva Ranjani (Dean – IQAC, CSE & Allied)
+- **Convenor:** Dr. S. Rathnamala (HOD – AI&DS)
+- **Co-Convenors:** Mrs. C. Nivedha, Ms. S. Yogalakshmi, Ms. C. Varsha, Mr. T. Deepan, Mrs. K. Priyanka
+- **Student Coordinators:** Ms. S. Ashna & A. Mohammed Shafik (III Year, AI&DS)
+
+---
+
+## 🚀 How to Run Locally
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Md-askar-cool/sympo2027.git
+   cd sympo2027
+   ```
+2. Open `index.html` in any modern web browser or serve via Python:
+   ```bash
+   python -m http.server 3000
+   ```
+3. Open `http://localhost:3000` in your browser.
