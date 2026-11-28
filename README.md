@@ -40,6 +40,20 @@
 
 ---
 
+## 📌 Event Participation Rules & Limits
+- **Total Events Available:** 1 Flagship Paper Presentation, 3 Technical Events, 3 Non-Technical Events.
+- **Scenario 1 (With Paper Presentation):**
+  - If a participant registers for **Paper Presentation**, they can only participate in:
+    - **Paper Presentation (1)**
+    - **1 Technical Event** (only)
+    - **1 Non-Technical Event** (only)
+- **Scenario 2 (Without Paper Presentation):**
+  - If a participant does **NOT** register for Paper Presentation, they can participate in:
+    - **Up to 2 Technical Events**
+    - **Up to 2 Non-Technical Events**
+
+---
+
 ## 👥 Organising Committee
 - **Chief Patron:** Mr. S. Mohamed Jaleel (Founder & Chairman)
 - **Patrons:**

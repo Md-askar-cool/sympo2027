@@ -442,9 +442,17 @@
             "Unleash Research • Inspire Innovation • Transform Ideas Into Reality"
           </p>
 
-          <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-4xl mb-8">
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-4xl mb-6">
             The Paper Presentation event at PHOENIX '27 provides an extraordinary arena for researchers, undergraduate and postgraduate scholars to exhibit novel methodologies, prototypes, algorithms, and analytical papers. Get evaluated by seasoned academic professors and industry experts.
           </p>
+
+          <!-- Participation Quota Callout for Paper Presenters -->
+          <div class="mb-8 p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-start gap-3">
+            <i class="fa-solid fa-circle-info text-amber-400 text-base mt-0.5"></i>
+            <div class="text-xs sm:text-sm text-slate-300">
+              <strong class="text-amber-300">Participation Policy for Paper Presenters:</strong> If you register for <strong>Paper Presentation</strong>, you can also participate in <strong>1 Technical Event</strong> and <strong>1 Non-Technical Event</strong>. (If you do not register for Paper Presentation, you can choose up to <strong>2 Technical</strong> and <strong>2 Non-Technical</strong> events).
+            </div>
+          </div>
 
           <!-- Domain Grid -->
           <div class="mb-8">
@@ -888,17 +896,61 @@
 
       </div>
 
-      <!-- Quick Note Banner -->
-      <div class="mt-12 p-4 rounded-xl bg-slate-900/80 border border-orange-500/30 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
-        <div class="flex items-center gap-3">
-          <i class="fa-solid fa-circle-exclamation text-orange-400 text-lg"></i>
-          <span class="text-slate-300">All registered participants are eligible to take part in multiple non-conflicting technical and non-technical rounds!</span>
+      <!-- IMPORTANT PARTICIPATION LIMITS NOTE -->
+      <div class="mt-12 glass-card p-6 sm:p-8 rounded-2xl border-2 border-orange-500/40 relative overflow-hidden shadow-xl bg-gradient-to-r from-slate-900/90 via-[#13172c] to-slate-900/90">
+        <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div class="space-y-3 max-w-4xl">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="w-8 h-8 rounded-lg bg-orange-500/20 text-orange-400 flex items-center justify-center font-bold text-base">
+                <i class="fa-solid fa-circle-info"></i>
+              </span>
+              <h3 class="text-lg sm:text-xl font-black text-white font-heading">
+                Important Event Participation Rules & Limits
+              </h3>
+              <span class="text-[10px] sm:text-xs bg-orange-500/20 text-orange-400 font-bold px-2.5 py-0.5 rounded-full border border-orange-500/30 uppercase tracking-wide">
+                Must Read
+              </span>
+            </div>
+            
+            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+              PHOENIX '27 features <strong>1 Flagship Paper Presentation</strong>, <strong>3 Technical Events</strong> (Tech Titans, Tech Connect, Innovex), and <strong>3 Non-Technical Events</strong> (Brand Battle, Cini Connect, Voice Vault). The event participation rules are:
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 pt-1">
+              <div class="p-3.5 rounded-xl bg-amber-500/10 border border-amber-500/30 text-xs text-slate-200">
+                <span class="font-bold text-amber-300 block mb-1.5 flex items-center gap-1.5 text-xs sm:text-sm">
+                  <i class="fa-solid fa-scroll text-amber-400"></i> Option 1: With Paper Presentation
+                </span>
+                <p class="text-slate-300 mb-1.5">If a participant registers for <strong>Paper Presentation</strong>, they can only participate in:</p>
+                <ul class="space-y-1 text-amber-200 font-semibold text-xs">
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span> Paper Presentation</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span> <strong>1 Technical Event</strong> (only)</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span> <strong>1 Non-Technical Event</strong> (only)</li>
+                </ul>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-orange-500/10 border border-orange-500/30 text-xs text-slate-200">
+                <span class="font-bold text-orange-300 block mb-1.5 flex items-center gap-1.5 text-xs sm:text-sm">
+                  <i class="fa-solid fa-laptop-code text-orange-400"></i> Option 2: Without Paper Presentation
+                </span>
+                <p class="text-slate-300 mb-1.5">If a participant does <strong>NOT</strong> register for Paper Presentation, they can participate in:</p>
+                <ul class="space-y-1 text-orange-200 font-semibold text-xs">
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-400"></span> <strong>Up to 2 Technical Events</strong></li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-400"></span> <strong>Up to 2 Non-Technical Events</strong></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="w-full lg:w-auto flex-shrink-0 flex flex-col sm:flex-row lg:flex-col gap-2.5 items-stretch lg:items-end">
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSd8z9_qtpH0shXrpxAfqFMg9-ZPQvwAmRl6vtFiF-tU2SIt1w/viewform?usp=publish-editor" 
+               target="_blank" rel="noopener noreferrer" 
+               class="px-6 py-3 rounded-xl btn-phoenix-primary font-bold text-xs sm:text-sm text-center text-white register-redirect-btn shadow-lg whitespace-nowrap">
+              <span>Register on Google Form →</span>
+            </a>
+            <span class="text-[11px] text-slate-400 text-center lg:text-right">₹300 per participant</span>
+          </div>
         </div>
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLSd8z9_qtpH0shXrpxAfqFMg9-ZPQvwAmRl6vtFiF-tU2SIt1w/viewform?usp=publish-editor" 
-           target="_blank" rel="noopener noreferrer" 
-           class="px-4 py-2 rounded-lg bg-orange-500 hover:bg-orange-600 font-bold text-white whitespace-nowrap register-redirect-btn">
-          Register Online Now →
-        </a>
       </div>
 
     </section>
@@ -1029,6 +1081,10 @@
             <li class="flex items-start gap-2.5">
               <i class="fa-solid fa-circle-check text-orange-400 mt-1"></i>
               <span><strong>Strict Anti-Malpractice:</strong> Any form of cheating, copying, or misconduct will lead to immediate disqualification without refund.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i class="fa-solid fa-circle-check text-orange-400 mt-1"></i>
+              <span><strong>Event Participation Quota & Limits:</strong> If you register for <strong>Paper Presentation</strong>, you can only participate in <strong>1 Technical Event</strong> and <strong>1 Non-Technical Event</strong>. If you do <strong>not</strong> register for Paper Presentation, you can participate in <strong>up to 2 Technical Events</strong> and <strong>up to 2 Non-Technical Events</strong>.</span>
             </li>
             <li class="flex items-start gap-2.5">
               <i class="fa-solid fa-circle-check text-orange-400 mt-1"></i>
@@ -1312,13 +1368,19 @@
         <!-- FAQ 3 -->
         <div class="accordion-item glass-card rounded-2xl border border-slate-800 overflow-hidden">
           <button class="accordion-header w-full px-6 py-4 flex items-center justify-between text-left text-white font-bold text-sm sm:text-base focus:outline-none">
-            <span>Can I participate in multiple events?</span>
+            <span>Can I participate in multiple events? What are the event limits?</span>
             <i class="fa-solid fa-chevron-down text-orange-400 accordion-arrow"></i>
           </button>
           <div class="accordion-content px-6 text-slate-300 text-xs sm:text-sm leading-relaxed">
-            <p class="pb-4">
-              Yes! You can take part in multiple events as long as the round timings do not clash. We recommend checking the schedule timeline so you can plan your participation across technical and non-technical categories smoothly.
-            </p>
+            <div class="pb-4 space-y-2">
+              <p>
+                Yes! PHOENIX '27 features <strong>1 Flagship Paper Presentation</strong>, <strong>3 Technical Events</strong>, and <strong>3 Non-Technical Events</strong>. The participation rules are:
+              </p>
+              <ul class="list-disc pl-5 space-y-1 text-slate-300">
+                <li><strong>With Paper Presentation:</strong> If you register for Paper Presentation, you can only participate in <strong>Paper Presentation + 1 Technical Event + 1 Non-Technical Event</strong>.</li>
+                <li><strong>Without Paper Presentation:</strong> If you do NOT register for Paper Presentation, you can participate in <strong>up to 2 Technical Events + up to 2 Non-Technical Events</strong>.</li>
+              </ul>
+            </div>
           </div>
         </div>
 
