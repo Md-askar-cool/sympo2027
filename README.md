@@ -65,7 +65,15 @@
 - **Coordinator:** Dr. S. Siva Ranjani (Dean – IQAC, CSE & Allied)
 - **Convenor:** Dr. S. Rathnamala (HOD – AI&DS)
 - **Co-Convenors:** Mrs. C. Nivedha, Ms. S. Yogalakshmi, Ms. C. Varsha, Mr. T. Deepan, Mrs. K. Priyanka
-- **Student Coordinators:** Ms. S. Ashna & A. Mohammed Shafik (III Year, AI&DS)
+- **Overall Student Coordinators:** Ms. S. Ashna & A. Mohammed Shafik (III Year, AI&DS)
+- **Event Student Coordinators:**
+  - **Paper Presentation:** Ahamed Ashik Deen
+  - **Tech Titans:** S. Mohammed Rifana Barvin
+  - **Tech Connect:** Chandralekha
+  - **Innovex:** Kavyaa
+  - **Brand Battle:** Harish
+  - **Cini Connect:** Manikandan raja
+  - **Voice Vault:** Vimal
 
 ---
 

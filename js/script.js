@@ -16,6 +16,7 @@ const EVENTS_DATA = {
     category: "Flagship",
     badgeClass: "tag-badge-gold",
     teamSize: "1 – 3 Members",
+    coordinator: "Ahamed Ashik Deen",
     registrationFee: "₹300 per participant",
     timing: "Morning Session • 10:30 AM",
     description: "A premier platform for aspiring engineers and researchers to present cutting-edge technological advancements and original research in Artificial Intelligence, Data Science, and allied domains.",
@@ -51,6 +52,7 @@ const EVENTS_DATA = {
     category: "Technical",
     badgeClass: "tag-badge",
     teamSize: "2 Members",
+    coordinator: "S. Mohammed Rifana Barvin",
     registrationFee: "₹300 per participant",
     timing: "Round 1: 10:45 AM | Finals: 01:45 PM",
     description: "Tech Titans is a three-round technical quiz competition designed to evaluate participants' technical knowledge, logical reasoning, programming skills, and problem-solving abilities. The event challenges participants through a written quiz, a rapid-fire round, and an output prediction challenge, ensuring an exciting and competitive experience for all.",
@@ -114,6 +116,7 @@ const EVENTS_DATA = {
     category: "Technical",
     badgeClass: "tag-badge",
     teamSize: "2 Members",
+    coordinator: "Chandralekha",
     registrationFee: "₹300 per participant",
     timing: "Round 1: 11:30 AM | Finals: 02:15 PM",
     description: "A dynamic technical event designed to test participants' observation, logical reasoning, technical knowledge, and lightning-fast associative thinking. Teams identify technical visuals, decipher blurred tech assets, sequence workflows, and answer high-octane rapid-fire questions.",
@@ -177,6 +180,7 @@ const EVENTS_DATA = {
     category: "Technical",
     badgeClass: "tag-badge",
     teamSize: "2 Members",
+    coordinator: "Kavyaa",
     registrationFee: "₹300 per participant",
     timing: "Phase 1: 11:00 AM | Phase 2: 02:00 PM",
     description: "INNOVEX is an innovation-based technical hack-sprint event that challenges participants to think beyond the ordinary and solve real-world problems using creative, practical, and scalable ideas. Teams receive a spot problem statement, analyze challenges, develop solutions, and pitch before a panel of industry & academic judges.",
@@ -226,6 +230,7 @@ const EVENTS_DATA = {
     category: "Non-Technical",
     badgeClass: "tag-badge-purple",
     teamSize: "2 Members",
+    coordinator: "Harish",
     registrationFee: "₹300 per participant",
     timing: "Afternoon Session • 01:30 PM",
     description: "A fun-filled, competitive corporate and marketing trivia challenge. Test your visual memory, tagline mastery, brand recognition, and marketing flair across fast-paced rounds.",
@@ -257,6 +262,7 @@ const EVENTS_DATA = {
     category: "Non-Technical",
     badgeClass: "tag-badge-purple",
     teamSize: "2 Members",
+    coordinator: "Manikandan raja",
     registrationFee: "₹300 per participant",
     timing: "Morning Session • 11:30 AM",
     description: "The ultimate entertainment and cinematic showdown for movie buffs! Connect actors, directors, iconic dialogues, hidden frames, and retro-to-modern musical clues.",
@@ -287,6 +293,7 @@ const EVENTS_DATA = {
     category: "Non-Technical",
     badgeClass: "tag-badge-purple",
     teamSize: "1 – 2 Members",
+    coordinator: "Vimal",
     registrationFee: "₹300 per participant",
     timing: "Afternoon Session • 02:00 PM",
     description: "Unleash your vocal prowess, oratory skills, humor, and live communication flair. Step up for RJ Hunt, rapid voice modulation, situational improv, and engaging debates.",
@@ -522,6 +529,12 @@ function openEventModal(eventId) {
       <div class="text-right">
         <span class="text-xs uppercase text-slate-400 block font-semibold">Team Size</span>
         <span class="text-sm font-bold text-white bg-slate-800/80 px-3 py-1 rounded-lg border border-slate-700 inline-block mt-0.5">👥 ${data.teamSize}</span>
+        ${data.coordinator ? `
+          <div class="mt-2 text-left sm:text-right">
+            <span class="text-[10px] uppercase text-slate-400 block font-semibold">Event Coordinator</span>
+            <span class="text-xs font-bold text-orange-400">${data.coordinator}</span>
+          </div>
+        ` : ''}
       </div>
     </div>
 
