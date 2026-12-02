@@ -13,7 +13,8 @@
   <!-- Open Graph / Social Sharing -->
   <meta property="og:title" content="PHOENIX '27 | Inter-College Symposium | Dept of AI&DS, SIT" />
   <meta property="og:description" content="Join PHOENIX '27 on Feb 5, 2027 at Sethu Institute of Technology. Technical & Non-Technical events, Paper Presentation, cash prizes, and certificates!" />
-  <meta property="og:image" content="assets/poster.jpg" />
+  <meta property="og:image" content="https://phoenix27.vercel.app/assets/poster.jpg" />
+  <meta property="og:url" content="https://phoenix27.vercel.app/" />
   <meta property="og:type" content="website" />
 
   <!-- Tailwind CSS CDN -->
@@ -1613,7 +1614,7 @@
           Join hundreds of talented students across colleges. Secure your entry for ₹300 now and showcase your technological supremacy on February 05, 2027!
         </p>
 
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10">
           <a href="https://docs.google.com/forms/d/e/1FAIpQLSd8z9_qtpH0shXrpxAfqFMg9-ZPQvwAmRl6vtFiF-tU2SIt1w/viewform?usp=publish-editor" 
              target="_blank" rel="noopener noreferrer" 
              class="w-full sm:w-auto px-8 py-4 rounded-xl btn-phoenix-primary font-bold text-base sm:text-lg flex items-center justify-center gap-3 shadow-2xl pulse-glow register-redirect-btn">
@@ -1623,6 +1624,26 @@
           <button onclick="openPosterModal()" class="w-full sm:w-auto px-6 py-4 rounded-xl btn-phoenix-secondary font-bold text-base">
             <i class="fa-regular fa-image mr-1"></i> View Official Poster
           </button>
+        </div>
+
+        <!-- Share & Scan QR Code Card -->
+        <div class="max-w-md mx-auto pt-8 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-center gap-5 text-left">
+          <div class="p-2.5 bg-white rounded-2xl shadow-xl border-2 border-orange-500/50 flex-shrink-0">
+            <img src="assets/phoenix27-qr.png" alt="QR Code for PHOENIX '27 Website (https://phoenix27.vercel.app/)" class="w-28 h-28 sm:w-32 sm:h-32 rounded-lg" />
+          </div>
+          <div class="space-y-2 text-center sm:text-left">
+            <span class="text-xs font-bold uppercase tracking-wider text-orange-400 block">
+              <i class="fa-solid fa-qrcode mr-1"></i> Scan to Open Website
+            </span>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Share <strong>phoenix27.vercel.app</strong> instantly with friends &amp; college groups by scanning this QR code.
+            </p>
+            <a href="assets/phoenix27-qr.png" download="Phoenix27_Website_QR.png"
+               class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-orange-500 text-orange-300 hover:text-white border border-orange-500/30 text-xs font-bold transition">
+              <i class="fa-solid fa-download"></i>
+              <span>Download QR Code (PNG)</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
