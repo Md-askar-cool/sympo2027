@@ -15,21 +15,37 @@ const EVENTS_DATA = {
     tagline: "Unleash Research • Inspire Innovation",
     category: "Flagship",
     badgeClass: "tag-badge-gold",
-    teamSize: "1 – 3 Members",
+    teamSize: "1 – 2 Members",
     coordinator: "Ahamed Ashik Deen",
     registrationFee: "₹300 per participant",
     timing: "Morning Session • 10:30 AM",
     description: "A premier platform for aspiring engineers and researchers to present cutting-edge technological advancements and original research in Artificial Intelligence, Data Science, and allied domains.",
     domains: [
-      "Generative AI, Large Language Models & Foundation Models",
-      "Data Science, Big Data Analytics & Predictive Modeling",
-      "Computer Vision, Deep Learning & Autonomous Systems",
-      "Cybersecurity, Privacy-Preserving AI & Cryptography",
-      "Internet of Things (IoT), Robotics & Edge Computing",
-      "AI in Healthcare, Sustainable Energy & Smart Cities"
+      "Artificial Intelligence (AI)",
+      "Machine Learning (ML)",
+      "Deep Learning (DL)",
+      "Data Science",
+      "Big Data Analytics",
+      "Natural Language Processing (NLP)",
+      "Computer Vision",
+      "Generative AI",
+      "Internet of Things (IoT)",
+      "Cloud Computing",
+      "Cybersecurity",
+      "Blockchain Technology",
+      "Robotics and Automation",
+      "Data Mining",
+      "Neural Networks",
+      "Explainable AI (XAI)",
+      "Edge Computing",
+      "Human-Computer Interaction",
+      "Software Engineering",
+      "Emerging Technologies",
+      "Networks",
+      "Others"
     ],
     rules: [
-      "Maximum of 1 to 3 members per team.",
+      "Maximum of 2 members per team (1 – 2 members).",
       "The paper must be original and free from plagiarism.",
       "Participants must submit their PPT slides/paper abstract prior to presentation.",
       "Each team will be given 7 minutes for presentation followed by 3 minutes of Q&A with judges.",
@@ -552,10 +568,10 @@ function openEventModal(eventId) {
     bodyHtml += `
       <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800">
         <h4 class="text-amber-400 font-bold mb-3 flex items-center gap-2">
-          <span>🎯</span> Suggested Presentation Domains
+          <span>🎯</span> Paper Presentation Topics (${data.domains.length})
         </h4>
-        <ul class="space-y-2">
-          ${data.domains.map(d => `<li class="flex items-start gap-2.5"><span class="text-amber-400 mt-0.5">⚡</span><span>${d}</span></li>`).join('')}
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm">
+          ${data.domains.map(d => `<li class="flex items-start gap-2 bg-slate-800/50 px-3 py-2 rounded-lg border border-slate-700/60"><span class="text-amber-400 mt-0.5">⚡</span><span>${d}</span></li>`).join('')}
         </ul>
       </div>
     `;

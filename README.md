@@ -18,7 +18,7 @@
 ## 🎯 Events & Competitions
 
 ### 📜 Flagship Event
-- **Paper Presentation:** Research presentations across Generative AI, Big Data Analytics, Computer Vision, Cybersecurity, IoT, and Smart Healthcare.
+- **Paper Presentation** *(Max 2 Members per team)*: Topics include Artificial Intelligence (AI), Machine Learning (ML), Deep Learning (DL), Data Science, Big Data Analytics, Natural Language Processing (NLP), Computer Vision, Generative AI, Internet of Things (IoT), Cloud Computing, Cybersecurity, Blockchain Technology, Robotics and Automation, Data Mining, Neural Networks, Explainable AI (XAI), Edge Computing, Human-Computer Interaction, Software Engineering, Emerging Technologies, Networks, and Others.
 
 ### 💻 Technical Events
 1. **TECH TITANS** (*"Knowledge Meets Logic"*):
@@ -65,7 +65,9 @@
 - **Coordinator:** Dr. S. Siva Ranjani (Dean – IQAC, CSE & Allied)
 - **Convenor:** Dr. S. Rathnamala (HOD – AI&DS)
 - **Co-Convenors:** Mrs. C. Nivedha, Ms. S. Yogalakshmi, Ms. C. Varsha, Mr. T. Deepan, Mrs. K. Priyanka
-- **Overall Student Coordinators:** Ms. S. Ashna & A. Mohammed Shafik (III Year, AI&DS)
+- **Overall Student Coordinators:**
+  - Ms. S. Ashna (III Year, AI&DS) — `9342627875`
+  - A. Mohammed Shafik (III Year, AI&DS) — `8220602654`
 - **Event Student Coordinators:**
   - **Paper Presentation:** Ahamed Ashik Deen
   - **Tech Titans:** S. Mohammed Rifana Barvin
