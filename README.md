@@ -70,14 +70,17 @@
 - **Overall Student Coordinators:**
   - Ms. S. Ashna (III Year, AI&DS) — `9342627875`
   - A. Mohammed Shafik (III Year, AI&DS) — `8220602654`
-- **Event Student Coordinators:**
-  - **Paper Presentation:** Ahamed Ashik Deen
-  - **Tech Titans:** S. Mohammed Rifana Barvin
-  - **Tech Connect:** Chandralekha
-  - **Innovex:** Kavyaa
-  - **Brand Battle:** Harish
-  - **Cini Connect:** Manikandan raja
-  - **Voice Vault:** Vimal
+- **Registration Queries & Doubts Helpdesk:**
+  - Rithika — `8637421288`
+  - Madhu Priya Lakshimi — `7530012850`
+- **Event Faculty & Student Coordinators:**
+  - **Paper Presentation:** Faculty: *Mrs. T. Vijayashanthi, Mrs. G. Girahalakshmi* | Student: **M. Munerra Begam**
+  - **Tech Titans:** Faculty: *Mrs. S. Pooncholai* | Student: **S. Mohammed Rifana Barvin**
+  - **Tech Connect:** Faculty: *Ms. P. Akilandeeswari* | Student: **S. Chandralekha**
+  - **Innovex:** Faculty: *Dr. M. Senthil Kumar* | Student: **V. Kavyaa**
+  - **Brand Battle:** Faculty: *Ms. S. Jeya Rosy, Mrs. A. Sahana Banu* | Student: **J. Ahamed Ashik Deen**
+  - **Cini Connect:** Faculty: *Mr. S. Narendran, Mrs. G. Ramsi* | Student: **Mohammed Askar A**
+  - **Voice Vault:** Faculty: *Mr. Arivu Pandeeswaran, Mr. K. Elangovan* | Student: **A. Krithik**
 
 ---
 
