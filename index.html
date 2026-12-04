@@ -16,6 +16,7 @@
   <meta property="og:image" content="https://phoenix27.vercel.app/assets/poster.jpg" />
   <meta property="og:url" content="https://phoenix27.vercel.app/" />
   <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/college-logo.png" />
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -84,18 +85,19 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
       
       <!-- Logo and Department Info -->
-      <a href="#home" class="flex items-center gap-3.5 group">
-        <div class="w-12 h-12 rounded-xl bg-gradient-fire p-0.5 shadow-lg shadow-orange-500/30 group-hover:scale-105 transition-transform">
-          <div class="w-full h-full bg-[#0d1020] rounded-[10px] flex items-center justify-center text-orange-400">
-            <i class="fa-solid fa-feather-pointed text-2xl text-gradient-phoenix"></i>
-          </div>
+      <a href="#home" class="flex items-center gap-3 group flex-shrink-0">
+        <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-white p-1 shadow-lg shadow-orange-500/30 border-2 border-amber-400/70 group-hover:scale-105 transition-transform flex-shrink-0">
+          <img src="assets/college-logo.png" alt="Sethu Institute of Technology Logo" class="w-full h-full object-contain rounded-full" />
         </div>
         <div>
           <div class="flex items-center gap-2">
             <span class="text-xl sm:text-2xl font-black font-brand tracking-wider text-white">PHOENIX<span class="text-orange-500">'27</span></span>
-            <span class="text-[10px] bg-orange-500/20 text-orange-400 px-2 py-0.5 rounded border border-orange-500/30 font-bold uppercase tracking-wide">AI & DS</span>
+            <span class="text-[10px] bg-orange-500/20 text-orange-400 px-2 py-0.5 rounded border border-orange-500/30 font-bold uppercase tracking-wide">AI &amp; DS</span>
           </div>
-          <p class="text-[11px] text-slate-400 font-medium tracking-tight">Sethu Institute of Technology</p>
+          <p class="text-[11px] text-slate-300 font-medium tracking-tight flex items-center gap-1.5">
+            <span class="px-1.5 py-0.2 rounded bg-amber-400 text-slate-950 font-black text-[9px] uppercase tracking-wider">NAAC A++</span>
+            <span>Sethu Institute of Technology</span>
+          </p>
         </div>
       </a>
 
@@ -178,9 +180,16 @@
         
         <!-- Institution Header Tag -->
         <div class="text-center max-w-4xl mx-auto mb-6">
-          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900/90 border border-orange-500/30 text-xs sm:text-sm font-semibold text-slate-300 mb-4 shadow-inner">
-            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-            <span>Sethu Institute of Technology (Autonomous) • NAAC 'A++' Accredited</span>
+          <div class="inline-flex flex-wrap items-center justify-center gap-3.5 px-5 py-2.5 rounded-2xl bg-slate-900/90 border border-orange-500/35 text-xs sm:text-sm font-semibold text-slate-200 mb-4 shadow-xl">
+            <img src="assets/college-logo.png" alt="Sethu Institute of Technology Logo" class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white p-1 object-contain shadow-lg border-2 border-amber-400/70" />
+            <div class="flex flex-wrap items-center justify-center gap-2 text-center sm:text-left">
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-gradient-to-r from-amber-300 via-amber-400 to-yellow-500 text-slate-950 font-black text-[11px] sm:text-xs uppercase tracking-wider shadow-md">
+                <i class="fa-solid fa-award text-[11px]"></i> NAAC A++
+              </span>
+              <span class="font-extrabold text-white text-sm sm:text-base tracking-wide">
+                Sethu Institute of Technology <span class="text-slate-300 font-semibold text-xs sm:text-sm">(Autonomous)</span>
+              </span>
+            </div>
           </div>
           <p class="text-xs sm:text-sm font-bold tracking-widest uppercase text-orange-400 mb-1">
             Department of Artificial Intelligence and Data Science Organizes
@@ -1543,18 +1552,23 @@
         <!-- Address & Connectivity -->
         <div class="lg:col-span-5 space-y-6">
           <div class="glass-card p-6 rounded-2xl border border-orange-500/20">
-            <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
-              <i class="fa-solid fa-building-columns text-orange-400"></i>
-              <span>Sethu Institute of Technology</span>
-            </h3>
+            <div class="flex items-center gap-3.5 mb-3">
+              <img src="assets/college-logo.png" alt="Sethu Institute of Technology Logo" class="w-12 h-12 rounded-full bg-white p-1 object-contain border border-amber-400/60 flex-shrink-0" />
+              <div>
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-amber-400 text-slate-950 font-black text-[10px] uppercase tracking-wider mb-1">
+                  <i class="fa-solid fa-award"></i> NAAC A++ Accredited
+                </span>
+                <h3 class="text-lg sm:text-xl font-bold text-white leading-tight">Sethu Institute of Technology</h3>
+              </div>
+            </div>
             <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-4">
-              An Autonomous Institution | NAAC 'A++' Grade<br />
+              An Autonomous Institution (Estd: 1995)<br />
               Pulloor, Kariapatti – Taluk,<br />
               Virudhunagar District – 626115, Tamil Nadu.
             </p>
             <div class="flex items-center gap-2 text-xs text-orange-400 font-semibold">
               <i class="fa-solid fa-phone"></i>
-              <span>Department of AI & DS, SIT</span>
+              <span>Department of AI &amp; DS, SIT</span>
             </div>
           </div>
 
@@ -1726,12 +1740,12 @@
     <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
       
       <div class="space-y-3">
-        <div class="flex items-center gap-2">
-          <i class="fa-solid fa-feather-pointed text-2xl text-orange-500"></i>
+        <div class="flex items-center gap-3">
+          <img src="assets/college-logo.png" alt="Sethu Institute of Technology Logo" class="w-10 h-10 rounded-full bg-white p-0.5 object-contain border border-amber-400/60" />
           <span class="text-xl font-bold font-brand text-white">PHOENIX<span class="text-orange-500">'27</span></span>
         </div>
         <p class="text-xs text-slate-400 leading-relaxed">
-          National Level Inter-College Technical Symposium conducted by the Department of Artificial Intelligence & Data Science, Sethu Institute of Technology.
+          National Level Inter-College Technical Symposium conducted by the Department of Artificial Intelligence &amp; Data Science, <span class="text-amber-300 font-semibold">NAAC A++</span> Sethu Institute of Technology.
         </p>
         <p class="text-xs text-orange-400 font-semibold">
           Date: 05 February 2027
@@ -1753,8 +1767,9 @@
       <div>
         <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Campus Location</h4>
         <p class="text-xs text-slate-400 leading-relaxed">
-          Sethu Institute of Technology<br />
-          An Autonomous Institution (NAAC 'A++')<br />
+          <span class="inline-block px-1.5 py-0.5 rounded bg-amber-400 text-slate-950 font-black text-[10px] uppercase tracking-wider mb-1">NAAC A++</span><br />
+          <strong class="text-slate-200">Sethu Institute of Technology</strong><br />
+          An Autonomous Institution<br />
           Pulloor, Kariapatti – 626115<br />
           Virudhunagar Dist, Tamil Nadu, India.
         </p>
