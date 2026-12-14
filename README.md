@@ -1,4 +1,4 @@
-# 🔥 PHOENIX '27 – National Level Technical Symposium
+# 🔥 PHOENIX '27 – National Level Symposium
 
 **Department of Artificial Intelligence and Data Science**  
 **Sethu Institute of Technology** (An Autonomous Institution, NAAC 'A++' Accredited, Estd: 1995)  
