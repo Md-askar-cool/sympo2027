@@ -1,5 +1,5 @@
 /* Phoenix '27 Custom Styling & Animations */
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Orbitron:wght@700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@700;800;900&family=Poppins:wght@500;600;700;800&display=swap');
 
 :root {
   --primary-glow: rgba(255, 94, 0, 0.4);
@@ -26,19 +26,44 @@ body {
 }
 
 body {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Inter', sans-serif;
   background-color: var(--bg-dark);
   color: #f1f5f9;
   position: relative;
 }
 
-h1, h2, h3, .font-heading {
-  font-family: 'Space Grotesk', sans-serif;
+/* Section Headings */
+h2, h3, h4, .font-heading {
+  font-family: 'Poppins', sans-serif;
 }
 
-.font-brand {
-  font-family: 'Orbitron', sans-serif;
-  letter-spacing: 0.06em;
+/* Main Heading / Brand */
+h1, .font-brand {
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 0.04em;
+}
+
+/* Event Cards */
+.event-card,
+.event-card h3,
+.event-card .font-heading,
+.event-card p,
+.event-card span {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Buttons */
+button,
+.btn-phoenix-primary,
+.btn-phoenix-secondary,
+.event-filter-btn,
+.register-redirect-btn,
+.event-card button,
+.event-card a.btn-phoenix-primary,
+.event-card a.btn-phoenix-secondary,
+.event-card .btn-phoenix-primary span,
+.event-card .btn-phoenix-secondary span {
+  font-family: 'Poppins', sans-serif;
 }
 
 /* Custom Scrollbar */
