@@ -192,9 +192,9 @@ const EVENTS_DATA = {
     ]
   },
 
-  "innovex": {
-    id: "innovex",
-    title: "INNOVEX",
+  "google-guru": {
+    id: "google-guru",
+    title: "GOOGLE GURU",
     tagline: "Where Ideas Turn Into Innovation",
     category: "Technical",
     badgeClass: "tag-badge",
@@ -203,7 +203,7 @@ const EVENTS_DATA = {
     coordinator: "V. Kavyaa",
     registrationFee: "₹300 per participant",
     timing: "Phase 1: 11:00 AM | Phase 2: 02:00 PM",
-    description: "INNOVEX is an innovation-based technical hack-sprint event that challenges participants to think beyond the ordinary and solve real-world problems using creative, practical, and scalable ideas. Teams receive a spot problem statement, analyze challenges, develop solutions, and pitch before a panel of industry & academic judges.",
+    description: "GOOGLE GURU is an innovation-based technical hack-sprint event that challenges participants to think beyond the ordinary and solve real-world problems using creative, practical, and scalable ideas. Teams receive a spot problem statement, analyze challenges, develop solutions, and pitch before a panel of industry & academic judges.",
     phases: [
       {
         name: "Phase 1 – Idea Sprint (20 Minutes)",
@@ -662,7 +662,7 @@ function openEventModal(eventId) {
     bodyHtml += `</div></div>`;
   }
 
-  // If phases are defined (e.g., Innovex)
+  // If phases are defined (e.g., Google Guru)
   if (data.phases && data.phases.length > 0) {
     bodyHtml += `
       <div>
