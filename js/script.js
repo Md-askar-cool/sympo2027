@@ -573,7 +573,7 @@ function openEventModal(eventId) {
   if (!modal || !modalContent) return;
 
   let bodyHtml = `
-    <div class="mb-6 flex flex-wrap items-center justify-between gap-3 border-b border-orange-500/20 pb-4">
+    <div class="mb-6 pr-12 flex flex-wrap items-center justify-between gap-3 border-b border-orange-500/20 pb-4">
       <div>
         <span class="inline-block px-3 py-1 text-xs font-bold rounded-full uppercase tracking-wider ${
           data.category === 'Technical' ? 'bg-orange-500/20 text-orange-400 border border-orange-500/40' :
