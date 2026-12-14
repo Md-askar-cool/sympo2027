@@ -1,4 +1,4 @@
-# 🔥 PHOENIX '27 – Inter-College Technical Symposium
+# 🔥 PHOENIX '27 – National Level Technical Symposium
 
 **Department of Artificial Intelligence and Data Science**  
 **Sethu Institute of Technology** (An Autonomous Institution, NAAC 'A++' Accredited, Estd: 1995)  
@@ -20,7 +20,7 @@
 ## 🎯 Events & Competitions
 
 ### 📜 Flagship Event
-- **Paper Presentation** *(Max 2 Members per team)*: Topics include Artificial Intelligence (AI), Machine Learning (ML), Deep Learning (DL), Data Science, Big Data Analytics, Natural Language Processing (NLP), Computer Vision, Generative AI, Internet of Things (IoT), Cloud Computing, Cybersecurity, Blockchain Technology, Robotics and Automation, Data Mining, Neural Networks, Explainable AI (XAI), Edge Computing, Human-Computer Interaction, Software Engineering, Emerging Technologies, Networks, and Others.
+- **Paper Presentation** *(Max 2 Members per team • **Cash Prize: ₹1,500**)*: Topics include Artificial Intelligence (AI), Machine Learning (ML), Deep Learning (DL), Data Science, Big Data Analytics, Natural Language Processing (NLP), Computer Vision, Generative AI, Internet of Things (IoT), Cloud Computing, Cybersecurity, Blockchain Technology, Robotics and Automation, Data Mining, Neural Networks, Explainable AI (XAI), Edge Computing, Human-Computer Interaction, Software Engineering, Emerging Technologies, Networks, and Others.
 
 ### 💻 Technical Events
 1. **TECH TITANS** (*"Knowledge Meets Logic"*):

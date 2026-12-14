@@ -16,6 +16,7 @@ const EVENTS_DATA = {
     category: "Flagship",
     badgeClass: "tag-badge-gold",
     teamSize: "1 – 2 Members",
+    cashPrize: "₹1,500",
     facultyCoordinator: "Mrs. T. Vijayashanthi & Mrs. G. Girahalakshmi",
     coordinator: "M. Munerra Begam",
     registrationFee: "₹300 per participant",
@@ -552,6 +553,11 @@ function openEventModal(eventId) {
       <div class="text-right">
         <span class="text-xs uppercase text-slate-400 block font-semibold">Team Size</span>
         <span class="text-sm font-bold text-white bg-slate-800/80 px-3 py-1 rounded-lg border border-slate-700 inline-block mt-0.5">👥 ${data.teamSize}</span>
+        ${data.cashPrize ? `
+          <div class="mt-2 text-left sm:text-right">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-gradient-to-r from-amber-400 to-orange-500 text-slate-950 font-black text-xs uppercase tracking-wider shadow">🏆 Cash Prize: ${data.cashPrize}</span>
+          </div>
+        ` : ''}
         ${data.facultyCoordinator ? `
           <div class="mt-2 text-left sm:text-right">
             <span class="text-[10px] uppercase text-slate-400 block font-semibold">Faculty Coordinator</span>
