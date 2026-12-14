@@ -40,6 +40,7 @@
 1. **BRAND BATTLE:** Logo trivia, slogan matchups, and 90-second impromptu ad pitch.
 2. **CINI CONNECT:** Frame identification, reverse dialogue / BGM hunt, and cinema connections.
 3. **VOICE VAULT:** Radio Jockey (RJ) hunt, voice modulation & dubbing, and spot debate.
+4. **E-SPORTS:** Competitive gaming tournament featuring qualifier lobbies, semi-finals, and championship showdown.
 
 ---
 
@@ -65,7 +66,7 @@
   - Mrs. S. M. Nilofer Fathima (Director – R&D)
   - Dr. S. M. Nazia Fathima (Director – Administration)
 - **Chief Coordinator:** Dr. G. D. Sivakumar (Principal)
-- **Coordinator:** Dr. S. Siva Ranjani (Dean – IQAC, CSE & Allied)
+- **Coordinator:** Dr. S. Siva Ranjani (Dean – IQAC, CS & Allied)
 - **Convenor:** Dr. S. Rathnamala (HOD – AI&DS)
 - **Co-Convenors:** Mrs. C. Nivedha, Ms. S. Yogalakshmi, Ms. C. Varsha, Mr. T. Deepan, Mrs. K. Priyanka
 - **Overall Student Coordinators:**

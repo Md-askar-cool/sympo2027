@@ -224,6 +224,71 @@ button,
   animation: float-slow 5s ease-in-out infinite;
 }
 
+/* Attractive Blinking Cash Prize Animation */
+@keyframes cash-prize-blink {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 18px rgba(251, 191, 36, 0.65), 0 0 36px rgba(249, 115, 22, 0.45);
+    filter: brightness(1);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 32px rgba(251, 191, 36, 1), 0 0 60px rgba(249, 115, 22, 0.85);
+    filter: brightness(1.2);
+  }
+}
+
+.cash-prize-blink {
+  animation: cash-prize-blink 1.1s infinite ease-in-out;
+}
+
+@keyframes text-blink-gold {
+  0%, 100% {
+    opacity: 1;
+    text-shadow: 0 0 12px rgba(251, 191, 36, 0.8), 0 0 24px rgba(245, 158, 11, 0.5);
+  }
+  50% {
+    opacity: 0.55;
+    text-shadow: 0 0 22px rgba(253, 224, 71, 1), 0 0 40px rgba(249, 115, 22, 0.9);
+  }
+}
+
+.cash-prize-text-blink {
+  animation: text-blink-gold 1.1s infinite ease-in-out;
+}
+
+/* E-Sports Blinking Card & Neon Badge */
+@keyframes esports-blink-border {
+  0%, 100% {
+    border-color: rgba(34, 211, 238, 0.85);
+    box-shadow: 0 0 20px rgba(34, 211, 238, 0.35), 0 0 40px rgba(168, 85, 247, 0.2);
+  }
+  50% {
+    border-color: rgba(244, 63, 94, 0.95);
+    box-shadow: 0 0 32px rgba(244, 63, 94, 0.65), 0 0 55px rgba(34, 211, 238, 0.45);
+  }
+}
+
+.esports-card-blink {
+  border-width: 2px;
+  animation: esports-blink-border 1.2s infinite ease-in-out;
+}
+
+@keyframes esports-badge-blink {
+  0%, 49% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50%, 100% {
+    opacity: 0.45;
+    transform: scale(0.97);
+  }
+}
+
+.esports-badge-blink {
+  animation: esports-badge-blink 0.9s infinite ease-in-out;
+}
+
 /* Background Ambient Orbs */
 .ambient-glow-1 {
   position: absolute;
