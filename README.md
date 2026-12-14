@@ -6,7 +6,7 @@
 
 📅 **Event Date:** February 05, 2027  
 🎟️ **Registration Fee:** ₹300 per participant (Includes Lunch, Welcome Kit & Certificate)  
-🏆 **Cash Prize:** ₹1,500 & Shields  
+🏆 **Prizes:** Exciting Cash Prize & Shields  
 🌐 **Live Website:** [https://phoenix27.vercel.app/](https://phoenix27.vercel.app/)  
 📱 **Website QR Code:** [`assets/phoenix27-qr.png`](assets/phoenix27-qr.png)  
 🔗 **Official Registration Link:** [Google Form Registration](https://docs.google.com/forms/d/e/1FAIpQLSd8z9_qtpH0shXrpxAfqFMg9-ZPQvwAmRl6vtFiF-tU2SIt1w/viewform?usp=publish-editor)
