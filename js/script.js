@@ -338,40 +338,6 @@ const EVENTS_DATA = {
       "Team Size: 1 or 2 Members.",
       "Creativity, humor, stage presence, and confidence will be rewarded."
     ]
-  },
-
-  "e-sports": {
-    id: "e-sports",
-    title: "E-SPORTS",
-    tagline: "Drop In • Squad Up • Dominate",
-    category: "Non-Technical",
-    badgeClass: "tag-badge-cyan",
-    teamSize: "2 Members / Squad",
-    facultyCoordinator: "Dept. of AI & DS",
-    coordinator: "Student Gaming Desk (AI & DS)",
-    registrationFee: "₹300 per participant",
-    timing: "Prelims: 11:30 AM | Finals: 02:30 PM",
-    description: "Step into the ultimate competitive gaming arena at PHOENIX '27! Battle against top college gamers in high-intensity mobile/PC esports tournaments testing reflexes, tactical coordination, and clutch gameplay for exciting cash prizes.",
-    rounds: [
-      {
-        name: "Round 1 – Qualifier Lobbies",
-        desc: "Registered squads/players compete in knockout custom room lobbies. Top-scoring teams based on placement and eliminations advance."
-      },
-      {
-        name: "Round 2 – Semi-Finals Clash",
-        desc: "High-stakes bracket matches with strict fair-play monitoring to determine the top finalists."
-      },
-      {
-        name: "Round 3 – Grand Championship Finals",
-        desc: "Live showdown on the main arena! Highest cumulative points and Victory Royale / Booyah / Match Wins crown the E-Sports Champions."
-      }
-    ],
-    rules: [
-      "Participants must bring their own mobile phones/accessories with the game fully updated.",
-      "Use of hacks, mod APKs, emulators (unless specified), triggers, or teaming is strictly prohibited and leads to instant disqualification.",
-      "Stable mobile network/hotspot is advised; organizers are not responsible for individual device issues.",
-      "Valid College ID card is mandatory and judges' decisions are final."
-    ]
   }
 };
 

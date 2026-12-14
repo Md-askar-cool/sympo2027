@@ -40,21 +40,22 @@
 1. **BRAND BATTLE:** Logo trivia, slogan matchups, and 90-second impromptu ad pitch.
 2. **CINI CONNECT:** Frame identification, reverse dialogue / BGM hunt, and cinema connections.
 3. **VOICE VAULT:** Radio Jockey (RJ) hunt, voice modulation & dubbing, and spot debate.
-4. **E-SPORTS:** Competitive gaming tournament featuring qualifier lobbies, semi-finals, and championship showdown.
+
+### 🎮 Special Event
+- **E-SPORTS:** Competitive gaming tournament *(subject to event participation quota rules below)*.
 
 ---
 
 ## 📌 Event Participation Rules & Limits
-- **Total Events Available:** 1 Flagship Paper Presentation, 3 Technical Events, 3 Non-Technical Events.
-- **Scenario 1 (With Paper Presentation):**
-  - If a participant registers for **Paper Presentation**, they can only participate in:
-    - **Paper Presentation (1)**
-    - **1 Technical Event** (only)
-    - **1 Non-Technical Event** (only)
-- **Scenario 2 (Without Paper Presentation):**
-  - If a participant does **NOT** register for Paper Presentation, they can participate in:
-    - **Up to 2 Technical Events**
-    - **Up to 2 Non-Technical Events**
+- **Total Events Available:** 1 Flagship Paper Presentation, 3 Technical Events, 3 Non-Technical Events, and E-Sports.
+- **Scenario 1 (Paper Presentation + E-Sports):**
+  - If a participant registers for **both Paper Presentation and E-Sports**, they **cannot** register for any Technical or Non-Technical events.
+- **Scenario 2 (Paper Presentation Only):**
+  - If a participant registers for **Paper Presentation only** (no E-Sports), they can participate in **1 Technical Event** and **1 Non-Technical Event**.
+- **Scenario 3 (E-Sports Only):**
+  - If a participant does **NOT** register for Paper Presentation and participates in **E-Sports**, they can register for **1 Technical Event** and **1 Non-Technical Event**.
+- **Scenario 4 (Without Paper Presentation & Without E-Sports):**
+  - If a participant does **NOT** register for Paper Presentation or E-Sports, they can register for **up to 2 Technical Events** and **up to 2 Non-Technical Events**.
 
 ---
 
