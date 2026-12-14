@@ -6,6 +6,7 @@
 
 📅 **Event Date:** February 05, 2027  
 🎟️ **Registration Fee:** ₹300 per participant (Includes Lunch, Welcome Kit & Certificate)  
+🏆 **Cash Prize:** ₹1,500 & Shields  
 🌐 **Live Website:** [https://phoenix27.vercel.app/](https://phoenix27.vercel.app/)  
 📱 **Website QR Code:** [`assets/phoenix27-qr.png`](assets/phoenix27-qr.png)  
 🔗 **Official Registration Link:** [Google Form Registration](https://docs.google.com/forms/d/e/1FAIpQLSd8z9_qtpH0shXrpxAfqFMg9-ZPQvwAmRl6vtFiF-tU2SIt1w/viewform?usp=publish-editor)
@@ -20,7 +21,7 @@
 ## 🎯 Events & Competitions
 
 ### 📜 Flagship Event
-- **Paper Presentation** *(Max 2 Members per team • **Cash Prize: ₹1,500**)*: Topics include Artificial Intelligence (AI), Machine Learning (ML), Deep Learning (DL), Data Science, Big Data Analytics, Natural Language Processing (NLP), Computer Vision, Generative AI, Internet of Things (IoT), Cloud Computing, Cybersecurity, Blockchain Technology, Robotics and Automation, Data Mining, Neural Networks, Explainable AI (XAI), Edge Computing, Human-Computer Interaction, Software Engineering, Emerging Technologies, Networks, and Others.
+- **Paper Presentation** *(Max 2 Members per team)*: Topics include Artificial Intelligence (AI), Machine Learning (ML), Deep Learning (DL), Data Science, Big Data Analytics, Natural Language Processing (NLP), Computer Vision, Generative AI, Internet of Things (IoT), Cloud Computing, Cybersecurity, Blockchain Technology, Robotics and Automation, Data Mining, Neural Networks, Explainable AI (XAI), Edge Computing, Human-Computer Interaction, Software Engineering, Emerging Technologies, Networks, and Others.
 
 ### 💻 Technical Events
 1. **TECH TITANS** (*"Knowledge Meets Logic"*):
